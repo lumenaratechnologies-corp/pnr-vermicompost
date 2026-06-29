@@ -1,0 +1,1816 @@
+ <!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://accounts.google.com https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com data:; img-src 'self' https: data:; connect-src 'self' https:; frame-src https://accounts.google.com; base-uri 'self'; form-action 'self'; object-src 'none';">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <title>PNR Organic Vermi Compost - Pure Organic Vermi Compost</title> 
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet"> 
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@100..900&display=swap" rel="stylesheet"> 
+    <link rel="icon" type="image/png" href="Logo%20Circle.png"> 
+    <link rel="stylesheet" href="styles.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"> 
+    <style> 
+        :root { 
+            --color-primary: #22c55e; 
+            --color-primary-dark: #15803d; 
+            --color-earth: #8b5e34; 
+            --color-accent: #65a30d; 
+            --color-bg: #f3fef6; 
+            --color-surface: #ffffff; 
+            --color-text: #022c22; 
+            --radius-lg: 20px; 
+            --shadow-soft: 0 14px 30px rgba(15, 23, 42, 0.12); 
+        } 
+ 
+        * { 
+            margin: 0; 
+            padding: 0; 
+            box-sizing: border-box; 
+        } 
+ 
+        html { 
+            scroll-behavior: smooth; 
+        } 
+ 
+        body { 
+            font-family: 'Poppins', sans-serif; 
+            line-height: 1.6; 
+            color: var(--color-text); 
+            overflow-x: hidden; 
+            background: radial-gradient(120% 120% at 0% 0%, #bbf7d0 0%, #f0fdf4 45%, #dcfce7 100%); 
+        } 
+ 
+        .lang-ta { 
+            font-family: 'Noto Sans Tamil', sans-serif; 
+            line-height: 1.72;
+        } 
+ 
+        /* Navigation */ 
+        nav { 
+            position: fixed; 
+            top: 0; 
+            width: 100%; 
+            background: rgba(255, 255, 255, 0.96); 
+            backdrop-filter: blur(16px); 
+            z-index: 1000; 
+            box-shadow: 0 1px 12px rgba(15, 23, 42, 0.08); 
+        } 
+ 
+        nav .container { 
+            display: flex; 
+            align-items: center; 
+            justify-content: space-between; 
+            padding: 0.8rem 20px; 
+            gap: 1rem;
+        } 
+ 
+        nav ul { 
+            list-style: none; 
+            display: flex; 
+            align-items: center; 
+            margin: 0; 
+            gap: 0.45rem;
+            transition: max-height 0.3s ease-in-out; 
+        } 
+ 
+        nav li { 
+            margin: 0;
+        } 
+ 
+        nav a { 
+            text-decoration: none; 
+            color: #4b5563; 
+            font-weight: 500; 
+            font-size: 0.95rem; 
+            letter-spacing: 0.02em; 
+            transition: color 0.2s ease, transform 0.2s ease; 
+        } 
+ 
+        nav a:hover { 
+            color: var(--color-primary); 
+            transform: translateY(-1px); 
+        } 
+
+        .lang-ta nav a {
+            font-size: 0.86rem;
+            letter-spacing: 0;
+            white-space: nowrap;
+        }
+
+        .lang-ta nav button {
+            font-size: 0.8rem;
+        }
+ 
+        nav button { 
+            background: rgba(47, 158, 68, 0.08); 
+            border-radius: 999px; 
+            border: none; 
+            padding: 6px 14px; 
+            font-size: 0.85rem; 
+            font-weight: 500; 
+            color: var(--color-primary-dark); 
+            cursor: pointer; 
+            transition: background 0.2s ease, transform 0.2s ease; 
+        } 
+ 
+        nav button:hover { 
+            background: rgba(47, 158, 68, 0.16); 
+            transform: translateY(-1px); 
+        } 
+ 
+        .logo { 
+            height: 52px; 
+        } 
+ 
+        .menu-toggle { 
+            display: none; 
+            font-size: 1.5rem; 
+            cursor: pointer; 
+            color: #111827; 
+        } 
+ 
+        /* Layout helpers */ 
+        section { 
+            padding: 96px 0; 
+        } 
+ 
+        .container { 
+            max-width: 1200px; 
+            margin: 0 auto; 
+            padding: 0 20px; 
+        } 
+ 
+        .section-heading { 
+            text-align: center; 
+            margin-bottom: 2.5rem; 
+        } 
+ 
+        .section-heading h2 { 
+            font-size: 2.4rem; 
+            font-weight: 600; 
+            margin-bottom: 0.75rem; 
+            letter-spacing: 0.02em; 
+        } 
+ 
+        .section-heading p { 
+            max-width: 620px; 
+            margin: 0 auto; 
+            color: #6b7280; 
+            font-size: 0.98rem; 
+        } 
+ 
+        /* Hero */ 
+        .hero { 
+            min-height: 100vh; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            padding: 120px 0 96px; 
+            position: relative; 
+            overflow: hidden; 
+        } 
+ 
+        .hero::before { 
+            content: ""; 
+            position: absolute; 
+            inset: 0; 
+            background: linear-gradient(rgba(6, 95, 70, 0.85), rgba(5, 46, 22, 0.9)), 
+                url('https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=2070&q=80') 
+                center/cover no-repeat; 
+            opacity: 0.9; 
+            mix-blend-mode: multiply; 
+        } 
+ 
+        .hero-content { 
+            position: relative; 
+            max-width: 720px; 
+            padding: 2.75rem 3rem; 
+            border-radius: 28px; 
+            background: linear-gradient(135deg, rgba(15, 23, 42, 0.96), rgba(15, 23, 42, 0.9)); 
+            box-shadow: var(--shadow-soft); 
+            text-align: left; 
+            color: #f9fafb; 
+            animation: fadeInUp 0.8s ease-out both; 
+        } 
+ 
+        .hero-kicker { 
+            display: inline-flex; 
+            align-items: center; 
+            gap: 0.5rem; 
+            padding: 4px 12px; 
+            border-radius: 999px; 
+            background: rgba(34, 197, 94, 0.1); 
+            border: 1px solid rgba(16, 185, 129, 0.22); 
+            font-size: 0.8rem; 
+            letter-spacing: 0.09em; 
+            text-transform: uppercase; 
+            color: #a7f3d0; 
+            margin-bottom: 1.25rem; 
+        } 
+ 
+        .hero h1 { 
+            font-size: 3.1rem; 
+            line-height: 1.1; 
+            margin-bottom: 1rem; 
+        } 
+
+        .lang-ta .hero h1 {
+            font-size: 2.45rem;
+            line-height: 1.22;
+        }
+ 
+        .hero span.highlight { 
+            color: #bbf7d0; 
+        } 
+ 
+        .hero p { 
+            font-size: 1.05rem; 
+            color: #e5e7eb; 
+            margin-bottom: 1.75rem; 
+        } 
+
+        .hero-actions { 
+            display: flex; 
+            flex-wrap: wrap; 
+            gap: 0.8rem; 
+            margin-bottom: 1.25rem; 
+        } 
+ 
+        .hero-meta { 
+            display: flex; 
+            flex-wrap: wrap; 
+            gap: 1.5rem; 
+            margin-top: 1.5rem; 
+            border-top: 1px solid rgba(55, 65, 81, 0.8); 
+            padding-top: 1.25rem; 
+        } 
+ 
+        .hero-stat { 
+            font-size: 0.9rem; 
+            color: #d1d5db; 
+        } 
+ 
+        .hero-stat strong { 
+            display: block; 
+            font-size: 1.3rem; 
+            font-weight: 600; 
+            color: #fefce8; 
+        } 
+ 
+        @keyframes fadeInUp { 
+            from { 
+                opacity: 0; 
+                transform: translateY(32px); 
+            } 
+            to { 
+                opacity: 1; 
+                transform: translateY(0); 
+            } 
+        } 
+ 
+        /* Buttons */ 
+        .btn { 
+            display: inline-flex; 
+            align-items: center; 
+            justify-content: center; 
+            padding: 12px 28px; 
+            border-radius: 999px; 
+            background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark)); 
+            color: #f9fafb; 
+            text-decoration: none; 
+            font-size: 0.95rem; 
+            font-weight: 600; 
+            letter-spacing: 0.04em; 
+            border: none; 
+            cursor: pointer; 
+            box-shadow: 0 14px 30px rgba(34, 197, 94, 0.3); 
+            transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease; 
+        } 
+ 
+        .btn.secondary { 
+            background: transparent; 
+            color: #e5e7eb; 
+            border: 1px solid rgba(148, 163, 184, 0.8); 
+            box-shadow: none; 
+        } 
+ 
+        .btn:hover { 
+            transform: translateY(-2px); 
+            box-shadow: 0 18px 36px rgba(22, 163, 74, 0.35); 
+        } 
+ 
+        .btn.secondary:hover { 
+            background: rgba(15, 23, 42, 0.9); 
+            box-shadow: none; 
+        } 
+ 
+        /* About */ 
+        .about { 
+            background: linear-gradient(180deg, #f9fafb 0%, #eef2ff 100%); 
+        } 
+ 
+        .about-inner { 
+            max-width: 960px; 
+            margin: 0 auto; 
+            padding: 2.25rem 2.5rem; 
+            border-radius: var(--radius-lg); 
+            background: rgba(255, 255, 255, 0.94); 
+            box-shadow: var(--shadow-soft); 
+            text-align: left; 
+            opacity: 0; 
+            transform: translateY(26px); 
+            transition: opacity 0.6s ease, transform 0.6s ease; 
+        } 
+ 
+        .about.animate .about-inner { 
+            opacity: 1; 
+            transform: translateY(0); 
+        } 
+ 
+        .about-inner p { 
+            font-size: 1rem; 
+            color: #374151; 
+        } 
+ 
+        /* Products */ 
+        .products { 
+            background: #f9fafb; 
+        } 
+ 
+        .grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); 
+            gap: 2rem; 
+            margin-top: 2.5rem; 
+        } 
+ 
+        .card { 
+            opacity: 0; 
+            transform: translateY(26px); 
+            transition: opacity 0.6s ease, transform 0.6s ease; 
+        } 
+ 
+        .products.animate .card { 
+            opacity: 1; 
+            transform: translateY(0); 
+        } 
+ 
+        .card-inner { 
+            background: var(--color-surface); 
+            border-radius: 18px; 
+            padding: 1.75rem 1.6rem; 
+            box-shadow: var(--shadow-soft); 
+            display: flex; 
+            flex-direction: column; 
+            gap: 0.75rem; 
+            height: 100%; 
+            transition: transform 0.18s ease, box-shadow 0.18s ease; 
+            text-align: left; 
+        } 
+ 
+        .card:hover .card-inner { 
+            transform: translateY(-6px); 
+            box-shadow: 0 22px 40px rgba(15, 23, 42, 0.18); 
+        } 
+ 
+        .card-front, 
+        .card-back { 
+            position: static; 
+            width: 100%; 
+            height: auto; 
+            padding: 0; 
+            border-radius: 0; 
+            box-shadow: none; 
+            background: transparent; 
+            color: inherit; 
+            display: block; 
+            overflow: visible; 
+        } 
+ 
+        .card-front h3 { 
+            font-size: 1.25rem; 
+            margin-bottom: 0.3rem; 
+        } 
+ 
+        .card-front p { 
+            font-size: 0.95rem; 
+            color: #6b7280; 
+        } 
+ 
+        .card-back { 
+            border-top: 1px solid #e5e7eb; 
+            padding-top: 0.85rem; 
+            margin-top: 0.85rem; 
+        } 
+ 
+        .card-back p { 
+            font-size: 0.95rem; 
+            color: #4b5563; 
+        } 
+ 
+        .card ul { 
+            margin-top: 0.85rem; 
+            padding-left: 1.1rem; 
+            font-size: 0.92rem; 
+            color: #4b5563; 
+        } 
+ 
+        .card li { 
+            margin-bottom: 0.4rem; 
+        } 
+ 
+        /* Benefits */ 
+        .benefits { 
+            background: #ecfdf5; 
+        } 
+ 
+        .benefits-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); 
+            gap: 1.75rem; 
+            margin-top: 2.2rem; 
+        } 
+ 
+        .benefit-card { 
+            background: var(--color-surface); 
+            border-radius: 18px; 
+            padding: 1.5rem 1.6rem; 
+            box-shadow: var(--shadow-soft); 
+            display: flex; 
+            align-items: flex-start; 
+            gap: 0.9rem; 
+        } 
+ 
+        .benefit-icon { 
+            width: 40px; 
+            height: 40px; 
+            border-radius: 999px; 
+            background: rgba(34, 197, 94, 0.1); 
+            border: 2px solid rgba(21, 128, 61, 0.6); 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            color: var(--color-primary-dark); 
+            font-size: 1.3rem; 
+        } 
+ 
+        .benefit-content h3 { 
+            font-size: 1.05rem; 
+            margin-bottom: 0.25rem; 
+        } 
+ 
+        .benefit-content p { 
+            font-size: 0.9rem; 
+            color: #4b5563; 
+        } 
+ 
+        /* Why Choose Us */ 
+        .why-us { 
+            background: #f9fafb; 
+        } 
+ 
+        .why-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); 
+            gap: 1.75rem; 
+            margin-top: 2.2rem; 
+        } 
+ 
+        .why-card { 
+            background: var(--color-surface); 
+            border-radius: 18px; 
+            padding: 1.5rem 1.6rem; 
+            border: 1px solid rgba(139, 94, 52, 0.18); 
+            box-shadow: 0 12px 28px rgba(148, 113, 72, 0.15); 
+        } 
+ 
+        .why-card h3 { 
+            font-size: 1.05rem; 
+            margin-bottom: 0.35rem; 
+            color: var(--color-earth); 
+        } 
+ 
+        .why-card p { 
+            font-size: 0.9rem; 
+            color: #4b5563; 
+        } 
+ 
+        /* Testimonials */ 
+        .testimonials { 
+            background: radial-gradient(circle at top left, #22c55e 0%, #15803d 50%, #052e16 100%); 
+            color: #ecfdf5; 
+            text-align: center; 
+        } 
+
+        .testimonials .section-heading h2,
+        .testimonials .section-heading p {
+            color: #ffffff;
+        }
+ 
+        .testimonial-grid { 
+            display: flex; 
+            flex-wrap: wrap; 
+            justify-content: center; 
+            gap: 1.5rem; 
+            margin-top: 2.5rem; 
+        } 
+ 
+        .testimonial { 
+            max-width: 340px; 
+            padding: 1.75rem 1.7rem; 
+            border-radius: 18px; 
+            background: rgba(6, 95, 70, 0.9); 
+            box-shadow: 0 16px 36px rgba(15, 23, 42, 0.45); 
+            text-align: left; 
+            opacity: 0; 
+            transform: translateY(26px); 
+            transition: opacity 0.6s ease, transform 0.6s ease; 
+        } 
+ 
+        .testimonials.animate .testimonial:nth-child(1), 
+        .testimonials.animate .testimonial:nth-child(2), 
+        .testimonials.animate .testimonial:nth-child(3) { 
+            opacity: 1; 
+            transform: translateY(0); 
+        } 
+ 
+        .testimonial p { 
+            font-style: italic; 
+            margin-bottom: 0.75rem; 
+        } 
+ 
+        /* Contact */ 
+        .contact { 
+            background: #f9fafb; 
+        } 
+ 
+        .contact-layout { 
+            display: grid; 
+            grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.2fr); 
+            gap: 2.5rem; 
+            margin-top: 2.5rem; 
+            align-items: flex-start; 
+        } 
+ 
+        .contact-details { 
+            font-size: 0.95rem; 
+            color: #374151; 
+        } 
+ 
+        .contact-details h3 { 
+            font-size: 1.05rem; 
+            margin-bottom: 0.75rem; 
+            color: var(--color-earth); 
+        } 
+ 
+        .contact-details p { 
+            margin-bottom: 0.6rem; 
+        } 
+ 
+        .contact-details strong { 
+            display: inline-block; 
+            min-width: 90px; 
+        } 
+
+        .contact-form-status {
+            margin-top: 0.25rem;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        .contact-form-status.success {
+            color: #15803d;
+        }
+
+        .contact-form-status.error {
+            color: #dc2626;
+        }
+ 
+        form { 
+            max-width: 640px; 
+            margin: 2.5rem auto 0; 
+            display: flex; 
+            flex-direction: column; 
+            gap: 1rem; 
+        } 
+ 
+        input, 
+        textarea { 
+            padding: 12px 14px; 
+            border: 1px solid #d1d5db; 
+            border-radius: 10px; 
+            font-size: 0.95rem; 
+            transition: border-color 0.18s ease, box-shadow 0.18s ease, background 0.18s ease; 
+            font-family: inherit; 
+        } 
+ 
+        input:focus, 
+        textarea:focus { 
+            border-color: var(--color-primary); 
+            outline: none; 
+            box-shadow: 0 0 0 1px rgba(34, 197, 94, 0.5); 
+            background: #f9fffb; 
+        } 
+ 
+        /* Gallery */ 
+        .gallery { 
+            background: #ecfdf5; 
+        } 
+
+        .gallery-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); 
+            gap: 1rem; 
+            margin-top: 2.2rem; 
+        } 
+
+        .gallery-item { 
+            border-radius: 18px; 
+            overflow: hidden; 
+            box-shadow: var(--shadow-soft); 
+        } 
+
+        .gallery-item img { 
+            width: 100%; 
+            height: auto; 
+            display: block; 
+        } 
+
+        /* Footer */ 
+        footer { 
+            background: #111827; 
+            color: #9ca3af; 
+            padding: 2.2rem 0 1.6rem; 
+            font-size: 0.9rem; 
+        } 
+
+        .footer-inner { 
+            max-width: 1200px; 
+            margin: 0 auto; 
+            padding: 0 20px; 
+            display: flex; 
+            flex-wrap: wrap; 
+            justify-content: space-between; 
+            gap: 1.8rem; 
+            align-items: flex-start; 
+        } 
+
+        .footer-section-title { 
+            font-size: 0.95rem; 
+            font-weight: 600; 
+            margin-bottom: 0.6rem; 
+            color: #e5e7eb; 
+        } 
+
+        .footer-links, 
+        .footer-social { 
+            list-style: none; 
+            padding: 0; 
+            margin: 0; 
+        } 
+
+        .footer-links li, 
+        .footer-social li { 
+            margin-bottom: 0.35rem; 
+        } 
+
+        .footer-links a, 
+        .footer-social a { 
+            color: #9ca3af; 
+            text-decoration: none; 
+            font-size: 0.88rem; 
+            display: inline-flex; 
+            align-items: center; 
+            gap: 0.4rem; 
+        } 
+ 
+        .footer-links a:hover, 
+        .footer-social a:hover { 
+            color: #bbf7d0; 
+        } 
+ 
+        .footer-social-icon { 
+            display: inline-flex; 
+            align-items: center; 
+            justify-content: center; 
+            width: 28px; 
+            height: 28px; 
+            border-radius: 999px; 
+            background: rgba(31, 41, 55, 0.9); 
+            font-size: 0.8rem; 
+            color: #e5e7eb; 
+            flex-shrink: 0; 
+        } 
+
+        .footer-bottom { 
+            margin-top: 1.2rem; 
+            text-align: center; 
+            color: #6b7280; 
+        } 
+ 
+        /* Chatbot */ 
+        .chatbot { 
+            position: fixed; 
+            bottom: 24px; 
+            right: 24px; 
+            z-index: 1100; 
+            font-family: 'Poppins', sans-serif; 
+        } 
+ 
+        .chatbot-toggle { 
+            display: inline-flex; 
+            align-items: center; 
+            justify-content: center; 
+            padding: 12px 18px; 
+            border-radius: 999px; 
+            background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark)); 
+            border: none; 
+            color: #f9fafb; 
+            font-size: 0.9rem; 
+            font-weight: 600; 
+            letter-spacing: 0.04em; 
+            cursor: pointer; 
+            box-shadow: 0 14px 30px rgba(22, 163, 74, 0.45); 
+            transition: transform 0.18s ease, box-shadow 0.18s ease; 
+        } 
+ 
+        .chatbot-toggle:hover { 
+            transform: translateY(-2px); 
+            box-shadow: 0 20px 40px rgba(22, 163, 74, 0.55); 
+        } 
+ 
+        .chatbot-toggle.hidden { 
+            display: none; 
+        } 
+ 
+        .chatbot-window { 
+            width: 340px; 
+            max-height: 520px; 
+            background: #ffffff; 
+            border-radius: 20px; 
+            box-shadow: 0 22px 60px rgba(15, 23, 42, 0.38); 
+            display: none; 
+            flex-direction: column; 
+            overflow: hidden; 
+        } 
+ 
+        .chatbot-window.open { 
+            display: flex; 
+        } 
+ 
+        .chatbot-header { 
+            padding: 0.9rem 1rem; 
+            background: linear-gradient(135deg, #166534, #22c55e); 
+            color: #ecfdf5; 
+            display: flex; 
+            align-items: center; 
+            justify-content: space-between; 
+            gap: 0.75rem; 
+        } 
+ 
+        .chatbot-title { 
+            font-weight: 600; 
+            font-size: 0.95rem; 
+        } 
+ 
+        .chatbot-subtitle { 
+            font-size: 0.8rem; 
+            opacity: 0.9; 
+        } 
+ 
+        .chatbot-close { 
+            background: transparent; 
+            border: none; 
+            color: #bbf7d0; 
+            font-size: 1.2rem; 
+            cursor: pointer; 
+        } 
+ 
+        .chatbot-messages { 
+            padding: 0.9rem 1rem 1rem; 
+            overflow-y: auto; 
+            display: flex; 
+            flex-direction: column; 
+            gap: 0.6rem; 
+            background: #f9fafb; 
+        } 
+ 
+        .chatbot-message { 
+            max-width: 88%; 
+            padding: 0.55rem 0.8rem; 
+            border-radius: 14px; 
+            font-size: 0.86rem; 
+            line-height: 1.4; 
+        } 
+ 
+        .chatbot-message.bot { 
+            align-self: flex-start; 
+            background: #e5f9ed; 
+            color: #14532d; 
+        } 
+ 
+        .chatbot-message.user { 
+            align-self: flex-end; 
+            background: #111827; 
+            color: #f9fafb; 
+        } 
+ 
+        .chatbot-input-area { 
+            display: flex; 
+            align-items: center; 
+            padding: 0.75rem 0.75rem 0.8rem; 
+            gap: 0.5rem; 
+            background: #ffffff; 
+            border-top: 1px solid #e5e7eb; 
+        } 
+ 
+        .chatbot-input-area input { 
+            flex: 1; 
+            border-radius: 999px; 
+            border: 1px solid #d1d5db; 
+            padding: 8px 12px; 
+            font-size: 0.86rem; 
+        } 
+ 
+        .chatbot-input-area button { 
+            padding: 8px 14px; 
+            border-radius: 999px; 
+            border: none; 
+            background: var(--color-primary); 
+            color: #f9fafb; 
+            font-size: 0.82rem; 
+            font-weight: 600; 
+            cursor: pointer; 
+        } 
+ 
+        .chatbot-input-area button:hover { 
+            background: var(--color-primary-dark); 
+        } 
+ 
+        /* Responsive */ 
+        @media (max-width: 768px) { 
+            .hero { 
+                padding: 112px 0 72px; 
+            } 
+ 
+            .hero-content { 
+                padding: 2.1rem 1.7rem; 
+            } 
+ 
+            .hero h1 { 
+                font-size: 2.2rem; 
+            } 
+
+            .lang-ta .hero h1 {
+                font-size: 1.95rem;
+                line-height: 1.3;
+            }
+ 
+            section { 
+                padding: 72px 0; 
+            } 
+ 
+            .section-heading h2 { 
+                font-size: 2rem; 
+            } 
+ 
+            .grid { 
+                grid-template-columns: 1fr; 
+            } 
+ 
+            .testimonial-grid { 
+                flex-direction: column; 
+                align-items: stretch; 
+            } 
+
+            .contact-layout { 
+                grid-template-columns: 1fr; 
+            } 
+ 
+            nav .container { 
+                justify-content: space-between; 
+                align-items: center; 
+            } 
+ 
+            nav ul { 
+                flex-direction: column; 
+                max-height: 0; 
+                overflow: hidden; 
+                width: 100%; 
+                position: absolute; 
+                top: 100%; 
+                left: 0; 
+                background: rgba(255, 255, 255, 0.98); 
+                backdrop-filter: blur(16px); 
+            } 
+ 
+            nav ul.active { 
+                max-height: 420px; 
+            } 
+ 
+            nav li { 
+                margin: 0.8rem 0; 
+                text-align: center; 
+            } 
+ 
+            .menu-toggle { 
+                display: block; 
+            } 
+ 
+            .logo { 
+                height: 40px; 
+            } 
+ 
+            .chatbot-window { 
+                width: calc(100vw - 32px); 
+                right: 16px; 
+            } 
+ 
+            .chatbot { 
+                right: 16px; 
+                bottom: 18px; 
+            } 
+        } 
+    </style> 
+</head> 
+<body> 
+    <div class="scroll-progress"></div> 
+    <nav> 
+        <div class="container"> 
+            <img src="Logo%20Circle.png" alt="PNR Organic Vermi Compost Logo" class="logo"> 
+            <div class="menu-toggle" id="menu-toggle">☰</div> 
+            <ul id="nav-menu"> 
+                <li><a href="#home" data-key="nav-home">Home</a></li> 
+                <li><a href="#about" data-key="nav-about">About</a></li> 
+                <li><a href="#products" data-key="nav-products">Products</a></li> 
+                <li><a href="#testimonials" data-key="nav-testimonials">Testimonials</a></li> 
+                <li><a href="#contact" data-key="nav-contact">Contact</a></li> 
+                <li><button id="lang-toggle" data-key="toggle-lang">Tamil</button></li> 
+            </ul> 
+        </div> 
+    </nav> 
+ 
+    <section id="home" class="hero"> 
+        <div class="container"> 
+            <div class="hero-content"> 
+                <div class="hero-kicker" data-key="hero-kicker">SUSTAINABLE • CHEMICAL-FREE • SOIL-FIRST</div> 
+                <h1 data-key="hero-h1">Pure Organic Vermi Compost for Healthy Soil &amp; Strong Plants</h1> 
+                <p data-key="hero-p">Natural vermi compost made using earthworms and organic inputs to build living soil, stronger roots, and long-lasting 
+fertility for farms and home gardens.</p> 
+                <div class="hero-actions"> 
+                    <a href="#products" class="btn" data-key="hero-btn-primary">Shop Now</a> 
+                    <a href="#contact" class="btn secondary" data-key="hero-btn-secondary">Contact Us</a> 
+                </div> 
+                <div class="hero-meta"> 
+                    <div class="hero-stat"> 
+                        <strong data-key="hero-stat1-strong">100% Organic</strong> 
+                        <span data-key="hero-stat1-text">Lab-tested vermi compost and Panchagavya formulations.</span> 
+                    </div> 
+                    <div class="hero-stat"> 
+                        <strong data-key="hero-stat2-strong">Soil-First Approach</strong> 
+                        <span data-key="hero-stat2-text">Designed to build structure, biology, and long-term fertility.</span> 
+                    </div> 
+                </div> 
+            </div> 
+        </div> 
+    </section> 
+ 
+    <section id="about" class="about"> 
+        <div class="container"> 
+            <div class="section-heading"> 
+                <h2 data-key="about-h2">About PNR Organic Vermi Compost</h2> 
+            </div> 
+            <div class="about-inner"> 
+                <p data-key="about-p">At PNR Organic Vermi Compost, we focus on one thing: building living, resilient soil. Our vermi compost is 
+carefully produced using premium feedstock and healthy worm populations, resulting in a stable, nutrient-dense product that supports strong root 
+development, better yields, and long-term soil health. From small home gardens to large-scale farms, we help growers move away from chemicals 
+and towards a more sustainable, regenerative way of farming.</p> 
+            </div> 
+        </div> 
+    </section> 
+ 
+    <section id="products" class="products"> 
+        <div class="container"> 
+            <div class="section-heading"> 
+                <h2 data-key="products-h2">Our Products</h2> 
+                <p data-key="products-intro">Professionally formulated inputs for healthy soil, stronger crops, natural home rituals, and a cleaner environment.</p> 
+            </div> 
+            <div class="grid"> 
+                <div class="card"> 
+                    <div class="card-inner"> 
+                        <div class="card-front"> 
+                            <h3 data-key="veg-h3">Premium Vermi Compost</h3> 
+                        </div> 
+                        <div class="card-back"> 
+                            <p data-key="veg-back-p">Produced using select organic feedstock and healthy earthworms, this premium vermi compost offers balanced 
+nutrition, rich microbial life, and improved soil structure for demanding crops.</p> 
+                            <ul> 
+                                <li data-key="veg-benefit1">Consistent texture for easy application in trays and beds.</li> 
+                                <li data-key="veg-benefit2">Supports strong root development and seedling vigour.</li> 
+                                <li data-key="veg-benefit3">Recommended for nurseries and vegetable growers.</li> 
+                            </ul> 
+                        </div> 
+                    </div> 
+                </div> 
+                <div class="card"> 
+                    <div class="card-inner"> 
+                        <div class="card-front"> 
+                            <h3 data-key="bulk-h3">Bulk Vermi Compost for Farmers</h3> 
+                        </div> 
+                        <div class="card-back"> 
+                            <p data-key="bulk-back-p">Bulk supply of stable, mature vermi compost for field crops, plantations, 
+and organic farms.</p> 
+                            <ul> 
+                                <li data-key="bulk-benefit1">Available in tonnage lots with competitive farmer pricing.</li> 
+                                <li data-key="bulk-benefit2">Suitable for soil application, furrow application, and basal dressing.</li> 
+                                <li data-key="bulk-benefit3">Logistics support for on-farm delivery (location dependent).</li> 
+                            </ul> 
+                        </div> 
+                    </div> 
+                </div> 
+                <div class="card"> 
+                    <div class="card-inner"> 
+                        <div class="card-front"> 
+                            <h3 data-key="garden-h3">Garden Pack for Home Plants</h3> 
+                        </div> 
+                        <div class="card-back"> 
+                            <p data-key="garden-back-p">Convenient packs of vermi compost curated for pots, planters, and kitchen gardens.</p> 
+                            <ul> 
+                                <li data-key="garden-benefit1">Ideal for flowering plants, indoor greens, and vegetables.</li> 
+                                <li data-key="garden-benefit2">Low odour and easy to store in apartments.</li> 
+                                <li data-key="garden-benefit3">Perfect starter pack for new organic gardeners.</li> 
+                            </ul> 
+                        </div> 
+                    </div> 
+                </div> 
+                <div class="card"> 
+                    <div class="card-inner"> 
+                        <div class="card-front"> 
+                            <h3 data-key="pglamp-h3">Panchagavya Cow Dung Lamp</h3> 
+                        </div> 
+                        <div class="card-back"> 
+                            <p data-key="pglamp-back-p">A Panchagavya-based cow dung lamp that supports chemical-free living—ideal for daily prayer, festivals, and creating a calm, sacred atmosphere at home.</p> 
+                            <ul> 
+                                <li data-key="pglamp-benefit1">Made from organic cow dung and traditional formulations—no synthetic wax or paraffin.</li> 
+                                <li data-key="pglamp-benefit2">Clean-burning option when used as directed; suited for indoor altars and small mandapams.</li> 
+                                <li data-key="pglamp-benefit3">Pairs naturally with our organic sambrani for a complete ritual set.</li> 
+                            </ul> 
+                        </div> 
+                    </div> 
+                </div> 
+                <div class="card"> 
+                    <div class="card-inner"> 
+                        <div class="card-front"> 
+                            <h3 data-key="sambrani-h3">Organic Sambrani</h3> 
+                        </div> 
+                        <div class="card-back"> 
+                            <p data-key="sambrani-back-p">Our organic sambrani is prepared from carefully chosen natural ingredients to release a warm, grounding aroma—perfect for pooja, meditation, and refreshing your living spaces.</p> 
+                            <ul> 
+                                <li data-key="sambrani-benefit1">Free from artificial perfumes and chemical boosters.</li> 
+                                <li data-key="sambrani-benefit2">Rich, traditional fragrance suited for homes, boutiques, and wellness corners.</li> 
+                                <li data-key="sambrani-benefit3">Complements Panchagavya lamps and natural repellents for an all-organic home routine.</li> 
+                            </ul> 
+                        </div> 
+                    </div> 
+                </div> 
+                <div class="card"> 
+                    <div class="card-inner"> 
+                        <div class="card-front"> 
+                            <h3 data-key="mosquito-h3">Chemical-Free Organic Mosquito Repellent</h3> 
+                        </div> 
+                        <div class="card-back"> 
+                            <p data-key="mosquito-back-p">An organic mosquito repellent formulated without DEET or synthetic pyrethroids—relying on trusted natural actives to help keep mosquitoes away while you enjoy open-air spaces.</p> 
+                            <ul> 
+                                <li data-key="mosquito-benefit1">Designed for households that prefer chemical-free pest care.</li> 
+                                <li data-key="mosquito-benefit2">Suitable support for terraces, courtyards, and farm stays when used as labelled.</li> 
+                                <li data-key="mosquito-benefit3">Aligns with PNR’s soil-first, nature-first philosophy beyond the field.</li> 
+                            </ul> 
+                        </div> 
+                    </div> 
+                </div> 
+            </div> 
+        </div> 
+    </section> 
+ 
+    <section id="benefits" class="benefits"> 
+        <div class="container"> 
+            <div class="section-heading"> 
+                <h2 data-key="benefits-h2">Key Benefits</h2> 
+                <p data-key="benefits-intro">Every batch of PNR Organic Vermi Compost is crafted to build living, resilient soil that rewards you season 
+after season.</p> 
+            </div> 
+            <div class="benefits-grid"> 
+                <div class="benefit-card"> 
+                    <div class="benefit-icon"> 
+                        <span>🌿</span> 
+                    </div> 
+                    <div class="benefit-content"> 
+                        <h3 data-key="benefit1-title">100% Organic</h3> 
+                        <p data-key="benefit1-text">Made only from natural inputs and earthworms, free from chemical additives and synthetic fertilisers.</p> 
+                    </div> 
+                </div> 
+                <div class="benefit-card"> 
+                    <div class="benefit-icon"> 
+                        <span>🌱</span> 
+                    </div> 
+                    <div class="benefit-content"> 
+                        <h3 data-key="benefit2-title">Improves Soil Fertility</h3> 
+                        <p data-key="benefit2-text">Enhances soil structure, moisture retention, and microbial activity for long-term fertility.</p> 
+                    </div> 
+                </div> 
+                <div class="benefit-card"> 
+                    <div class="benefit-icon"> 
+                        <span>⚡</span> 
+                    </div> 
+                    <div class="benefit-content"> 
+                        <h3 data-key="benefit3-title">Boosts Plant Growth</h3> 
+                        <p data-key="benefit3-text">Supports strong root development, better flowering, and improved yields in a wide range of crops.</p> 
+                    </div> 
+                </div> 
+                <div class="benefit-card"> 
+                    <div class="benefit-icon"> 
+                        <span>♻️</span> 
+                    </div> 
+                    <div class="benefit-content"> 
+                        <h3 data-key="benefit4-title">Eco-Friendly &amp; Chemical Free</h3> 
+                        <p data-key="benefit4-text">Transforms organic matter into valuable compost, helping reduce waste and protect soil health.</p> 
+                    </div> 
+                </div> 
+            </div> 
+        </div> 
+    </section> 
+ 
+    <section id="whyus" class="why-us"> 
+        <div class="container"> 
+            <div class="section-heading"> 
+                <h2 data-key="why-h2">Why Choose PNR Organic Vermi Compost</h2> 
+                <p data-key="why-intro">We combine traditional composting wisdom with strict quality checks to deliver consistent results to every grower.</p> 
+            </div> 
+            <div class="why-grid"> 
+                <div class="why-card"> 
+                    <h3 data-key="why1-title">High Nutrient Compost</h3> 
+                    <p data-key="why1-text">Balanced macro and micro nutrients with rich microbial life, suitable for both field crops and specialist crops.</p> 
+                </div> 
+                <div class="why-card"> 
+                    <h3 data-key="why2-title">Trusted by Farmers</h3> 
+                    <p data-key="why2-text">Used by farmers, nurseries, and home gardeners who value predictable performance and transparent processes.</p> 
+                </div> 
+                <div class="why-card"> 
+                    <h3 data-key="why3-title">Quality Checked</h3> 
+                    <p data-key="why3-text">Monitored production and regular quality checks to ensure maturity, stability, and freedom from harmful residues.</p> 
+                </div> 
+                <div class="why-card"> 
+                    <h3 data-key="why4-title">Fast, Reliable Delivery</h3> 
+                    <p data-key="why4-text">Organised dispatch and logistics support to make sure your compost reaches you on time, season after season.</p> 
+                </div> 
+            </div> 
+        </div> 
+    </section> 
+ 
+    <section id="testimonials" class="testimonials"> 
+        <div class="container"> 
+            <div class="section-heading"> 
+                <h2 data-key="test-h2">What Our Customers Say</h2> 
+                <p data-key="test-intro">Growers and gardeners trust PNR Organic Vermi Compost for consistent quality and results.</p> 
+            </div> 
+            <div class="testimonial-grid"> 
+                <div class="testimonial"> 
+                    <p data-key="test1-p">"The best vermi compost I've ever used! My plants are thriving."</p> 
+                    <strong data-key="test1-strong">-</strong> 
+                </div> 
+                <div class="testimonial"> 
+                    <p data-key="test2-p">"The garden packs are easy to use and my terrace garden looks greener and healthier throughout the year."</p> 
+                    <strong data-key="test2-strong">- Priya, Home Gardener, Coimbatore</strong> 
+                </div> 
+                <div class="testimonial"> 
+                    <p data-key="test3-p">"Reliable quality and timely delivery have made PNR a long-term partner for our nursery operations."</p> 
+                    <strong data-key="test3-strong">- Senthil, Nursery Owner, Salem</strong> 
+                </div> 
+            </div> 
+        </div> 
+    </section> 
+ 
+    <section id="gallery" class="gallery"> 
+        <div class="container"> 
+            <div class="section-heading"> 
+                <h2 data-key="gallery-h2">Gallery</h2> 
+                <p data-key="gallery-intro">A glimpse into our composting process, fields, and the plants nourished by PNR Organic Vermi Compost.</p> 
+            </div> 
+            <div class="gallery-grid"> 
+                <figure class="gallery-item"> 
+                    <img src="gallery-1.png" alt="Hand applying vermicompost near a young plant"> 
+                </figure> 
+                <figure class="gallery-item"> 
+                    <img src="gallery-2.png" alt="Seedling and vermicompost in hand"> 
+                </figure> 
+                <figure class="gallery-item"> 
+                    <img src="download.jpg" alt="Vermicompost product pile"> 
+                </figure> 
+            </div> 
+        </div> 
+    </section> 
+
+    <section id="contact" class="contact"> 
+        <div class="container"> 
+            <div class="section-heading"> 
+                <h2 data-key="contact-h2">Contact Us</h2> 
+                <p data-key="contact-p">Have a question, need pricing, or want to discuss bulk orders? Share a few details and our team will respond 
+promptly.</p> 
+            </div> 
+            <div class="contact-layout"> 
+                <div class="contact-details"> 
+                    <h3 data-key="contact-details-h3">Reach PNR Organic Vermi Compost</h3> 
+                    <p><strong data-key="contact-phone-label">Phone:</strong> <span data-key="contact-phone-value">90422 12077 / 91501 76679</span></p> 
+                    <p><strong data-key="contact-email-label">Email:</strong> <span data-key="contact-email-value">contact@pnr.org.in</span></p> 
+                    <p><strong data-key="contact-address-label">Address:</strong> <span data-key="contact-address-value">PNR Organic Vermi Compost, Tamil Nadu, India</span></p> 
+                    <p data-key="contact-note">Share your crop type or garden size when you contact us so we can suggest the right product and application 
+rate.</p> 
+                </div> 
+                <form id="contact-form" action="https://formsubmit.co/revathisparkle@gmail.com" method="POST"> 
+                    <input type="hidden" name="_subject" value="New contact message - PNR Website"> 
+                    <input type="hidden" name="_captcha" value="false"> 
+                    <input type="text" name="name" placeholder="Your Name" data-key="contact-name" autocomplete="name" maxlength="60" required> 
+                    <input type="tel" name="phone" placeholder="Your Phone" data-key="contact-phone-placeholder" autocomplete="tel" inputmode="tel" maxlength="20" required> 
+                    <textarea name="message" rows="4" placeholder="Your Message" data-key="contact-message" autocomplete="off" maxlength="500" required></textarea> 
+                    <button type="submit" class="btn" data-key="contact-btn">Send Message</button> 
+                    <p id="contact-form-status" class="contact-form-status" hidden aria-live="polite"></p> 
+                </form> 
+            </div> 
+        </div> 
+    </section> 
+ 
+    <div class="chatbot" aria-label="Chat with PNR"> 
+        <button class="chatbot-toggle" id="chatbot-toggle" data-key="chat-toggle">Chat with PNR Assist</button> 
+        <div class="chatbot-window" id="chatbot-window" aria-live="polite"> 
+            <div class="chatbot-header"> 
+                <div> 
+                    <div class="chatbot-title" data-key="chat-title">PNR Assist</div> 
+                    <div class="chatbot-subtitle" data-key="chat-subtitle">AI assistant for PNR Organic Vermi Compost</div> 
+                </div> 
+                <button class="chatbot-close" id="chatbot-close" aria-label="Close chat">&times;</button> 
+            </div> 
+            <div class="chatbot-messages" id="chatbot-messages"> 
+                <div class="chatbot-message bot" data-key="chat-greeting"> 
+                    Hi, I’m PNR Assist. Ask me anything about our vermi compost, Panchagavya Sambrani, or bulk orders and I’ll guide you like a professional 
+consultant. 
+                </div> 
+            </div> 
+            <form class="chatbot-input-area" id="chatbot-form"> 
+                <input type="text" id="chatbot-input" placeholder="Type your question…" data-key="chat-placeholder" autocomplete="off" required> 
+                <button type="submit" data-key="chat-send">Send</button> 
+            </form> 
+        </div> 
+    </div> 
+ 
+    <footer> 
+        <div class="footer-inner"> 
+            <div class="footer-about"> 
+                <div class="footer-section-title" data-key="footer-about-title">PNR Organic Vermi Compost</div> 
+                <p data-key="footer-about-text">Pure organic vermi compost and related products focused on building living, resilient soil for farms and 
+home gardens.</p> 
+            </div> 
+            <div class="footer-links-wrap"> 
+                <div class="footer-section-title" data-key="footer-links-title">Quick Links</div> 
+                <ul class="footer-links"> 
+                    <li><a href="#home" data-key="footer-link-home">Home</a></li> 
+                    <li><a href="#about" data-key="footer-link-about">About</a></li> 
+                    <li><a href="#products" data-key="footer-link-products">Products</a></li> 
+                    <li><a href="#benefits" data-key="footer-link-benefits">Benefits</a></li> 
+                    <li><a href="#whyus" data-key="footer-link-whyus">Why Choose Us</a></li> 
+                    <li><a href="#gallery" data-key="footer-link-gallery">Gallery</a></li> 
+                    <li><a href="#contact" data-key="footer-link-contact">Contact</a></li> 
+                </ul> 
+            </div> 
+
+        </div> 
+        <div class="footer-bottom"> 
+            <p data-key="footer-text">&copy; 2026 PNR Organic Vermi Compost. All rights reserved.</p> 
+        </div> 
+    </footer> 
+ 
+    <script src="script.js" defer></script> 
+    <script> 
+        document.addEventListener('DOMContentLoaded', function () { 
+            const menuToggle = document.getElementById('menu-toggle'); 
+            const navMenu = document.getElementById('nav-menu'); 
+            const langToggle = document.getElementById('lang-toggle'); 
+ 
+            if (menuToggle && navMenu) { 
+                menuToggle.addEventListener('click', function () { 
+                    navMenu.classList.toggle('active'); 
+                }); 
+            } 
+ 
+            const translations = { 
+                en: { 
+                    'nav-home': 'Home', 
+                    'nav-about': 'About', 
+                    'nav-products': 'Products', 
+                    'nav-testimonials': 'Testimonials', 
+                    'nav-contact': 'Contact', 
+                    'toggle-lang': 'Tamil',
+                    'hero-kicker': 'SUSTAINABLE • CHEMICAL-FREE • SOIL-FIRST', 
+                    'hero-h1': 'Pure Organic Vermi Compost for Healthy Soil & Strong Plants', 
+                    'hero-p': 'Natural vermi compost made using earthworms and organic inputs to build living soil, stronger roots, and long-lasting fertility for farms and home gardens.', 
+                    'hero-btn-primary': 'Shop Now', 
+                    'hero-btn-secondary': 'Contact Us', 
+                    'hero-stat1-strong': '100% Organic', 
+                    'hero-stat1-text': 'Lab-tested vermi compost and Panchagavya formulations.', 
+                    'hero-stat2-strong': 'Soil-First Approach', 
+                    'hero-stat2-text': 'Designed to build structure, biology, and long-term fertility.', 
+                    'about-h2': 'About PNR Organic Vermi Compost', 
+                    'about-p': 'At PNR Organic Vermi Compost, we focus on one thing: building living, resilient soil. Our vermi compost is carefully produced using premium feedstock and healthy worm populations, resulting in a stable, nutrient-dense product that supports strong root development, better yields, and long-term soil health. From small home gardens to large-scale farms, we help growers move away from chemicals and towards a more sustainable, regenerative way of farming.', 
+                    'products-h2': 'Our Products', 
+                    'products-intro': 'Professionally formulated inputs for healthy soil, stronger crops, natural home rituals, and a cleaner environment.', 
+                    'veg-h3': 'Premium Vermi Compost', 
+                    'veg-back-p': 'Produced using select organic feedstock and healthy earthworms, this premium vermi compost offers balanced nutrition, rich microbial life, and improved soil structure for demanding crops.', 
+                    'veg-benefit1': 'Consistent texture for easy application in trays and beds.',
+                    'veg-benefit2': 'Supports strong root development and seedling vigour.',
+                    'veg-benefit3': 'Recommended for nurseries and vegetable growers.',
+                    'bulk-h3': 'Bulk Vermi Compost for Farmers',
+                    'bulk-back-p': 'Bulk supply of stable, mature vermi compost for field crops, plantations, and organic farms.',
+                    'bulk-benefit1': 'Available in tonnage lots with competitive farmer pricing.',
+                    'bulk-benefit2': 'Suitable for soil application, furrow application, and basal dressing.',
+                    'bulk-benefit3': 'Logistics support for on-farm delivery (location dependent).',
+                    'garden-h3': 'Garden Pack for Home Plants',
+                    'garden-back-p': 'Convenient packs of vermi compost curated for pots, planters, and kitchen gardens.',
+                    'garden-benefit1': 'Ideal for flowering plants, indoor greens, and vegetables.',
+                    'garden-benefit2': 'Low odour and easy to store in apartments.',
+                    'garden-benefit3': 'Perfect starter pack for new organic gardeners.',
+                    'pglamp-h3': 'Panchagavya Cow Dung Lamp',
+                    'pglamp-back-p': 'A Panchagavya-based cow dung lamp that supports chemical-free living—ideal for daily prayer, festivals, and creating a calm, sacred atmosphere at home.',
+                    'pglamp-benefit1': 'Made from organic cow dung and traditional formulations—no synthetic wax or paraffin.',
+                    'pglamp-benefit2': 'Clean-burning option when used as directed; suited for indoor altars and small mandapams.',
+                    'pglamp-benefit3': 'Pairs naturally with our organic sambrani for a complete ritual set.',
+                    'sambrani-h3': 'Organic Sambrani',
+                    'sambrani-back-p': 'Our organic sambrani is prepared from carefully chosen natural ingredients to release a warm, grounding aroma—perfect for pooja, meditation, and refreshing your living spaces.',
+                    'sambrani-benefit1': 'Free from artificial perfumes and chemical boosters.',
+                    'sambrani-benefit2': 'Rich, traditional fragrance suited for homes, boutiques, and wellness corners.',
+                    'sambrani-benefit3': 'Complements Panchagavya lamps and natural repellents for an all-organic home routine.',
+                    'mosquito-h3': 'Chemical-Free Organic Mosquito Repellent',
+                    'mosquito-back-p': 'An organic mosquito repellent formulated without DEET or synthetic pyrethroids—relying on trusted natural actives to help keep mosquitoes away while you enjoy open-air spaces.',
+                    'mosquito-benefit1': 'Designed for households that prefer chemical-free pest care.',
+                    'mosquito-benefit2': 'Suitable support for terraces, courtyards, and farm stays when used as labelled.',
+                    'mosquito-benefit3': 'Aligns with PNR’s soil-first, nature-first philosophy beyond the field.',
+                    'benefits-h2': 'Key Benefits',
+                    'benefits-intro': 'Every batch of PNR Organic Vermi Compost is crafted to build living, resilient soil that rewards you season after season.',
+                    'benefit1-title': '100% Organic',
+                    'benefit1-text': 'Made only from natural inputs and earthworms, free from chemical additives and synthetic fertilisers.',
+                    'benefit2-title': 'Improves Soil Fertility',
+                    'benefit2-text': 'Enhances soil structure, moisture retention, and microbial activity for long-term fertility.',
+                    'benefit3-title': 'Boosts Plant Growth',
+                    'benefit3-text': 'Supports strong root development, better flowering, and improved yields in a wide range of crops.',
+                    'benefit4-title': 'Eco-Friendly & Chemical Free',
+                    'benefit4-text': 'Transforms organic matter into valuable compost, helping reduce waste and protect soil health.',
+                    'why-h2': 'Why Choose PNR Organic Vermi Compost',
+                    'why-intro': 'We combine traditional composting wisdom with strict quality checks to deliver consistent results to every grower.',
+                    'why1-title': 'High Nutrient Compost',
+                    'why1-text': 'Balanced macro and micro nutrients with rich microbial life, suitable for both field crops and specialist crops.',
+                    'why2-title': 'Trusted by Farmers',
+                    'why2-text': 'Used by farmers, nurseries, and home gardeners who value predictable performance and transparent processes.',
+                    'why3-title': 'Quality Checked',
+                    'why3-text': 'Monitored production and regular quality checks to ensure maturity, stability, and freedom from harmful residues.',
+                    'why4-title': 'Fast, Reliable Delivery',
+                    'why4-text': 'Organised dispatch and logistics support to make sure your compost reaches you on time, season after season.',
+                    'test-h2': 'What Our Customers Say', 
+                    'test-intro': 'Growers and gardeners trust PNR Organic Vermi Compost for consistent quality and results.', 
+                    'test1-p': '"The best vermi compost I\'ve ever used! My plants are thriving."', 
+                    'test1-strong': '-', 
+                    'test2-p': '"The garden packs are easy to use and my terrace garden looks greener and healthier throughout the year."',
+                    'test2-strong': '- Priya, Home Gardener, Coimbatore',
+                    'test3-p': '"Reliable quality and timely delivery have made PNR a long-term partner for our nursery operations."',
+                    'test3-strong': '- Senthil, Nursery Owner, Salem',
+                    'gallery-h2': 'Gallery',
+                    'gallery-intro': 'A glimpse into our composting process, fields, and the plants nourished by PNR Organic Vermi Compost.',
+                    'contact-h2': 'Contact Us', 
+                    'contact-p': 'Have a question, need pricing, or want to discuss bulk orders? Share a few details and our team will respond promptly.', 
+                    'contact-details-h3': 'Reach PNR Organic Vermi Compost',
+                    'contact-phone-label': 'Phone:',
+                    'contact-phone-value': '90422 12077 / 91501 76679',
+                    'contact-email-label': 'Email:',
+                    'contact-email-value': 'contact@pnr.org.in',
+                    'contact-address-label': 'Address:',
+                    'contact-address-value': 'PNR Organic Vermi Compost, Tamil Nadu, India',
+                    'contact-note': 'Share your crop type or garden size when you contact us so we can suggest the right product and application rate.',
+                    'contact-name': 'Your Name', 
+                    'contact-phone-placeholder': 'Your Phone',
+                    'contact-message': 'Your Message', 
+                    'contact-btn': 'Send Message', 
+                    'chat-toggle': 'Chat with PNR Assist', 
+                    'chat-title': 'PNR Assist', 
+                    'chat-subtitle': 'AI assistant for PNR Organic Vermi Compost', 
+                    'chat-greeting': 'Hi, I’m PNR Assist. Ask me anything about our vermi compost, Panchagavya cow dung lamps, organic sambrani, chemical-free mosquito repellent, or bulk orders and I’ll guide you like a professional consultant.', 
+                    'chat-placeholder': 'Type your question…', 
+                    'chat-send': 'Send', 
+                    'footer-about-title': 'PNR Organic Vermi Compost',
+                    'footer-about-text': 'Pure organic vermi compost and related products focused on building living, resilient soil for farms and home gardens.',
+                    'footer-links-title': 'Quick Links',
+                    'footer-link-home': 'Home',
+                    'footer-link-about': 'About',
+                    'footer-link-products': 'Products',
+                    'footer-link-benefits': 'Benefits',
+                    'footer-link-whyus': 'Why Choose Us',
+                    'footer-link-gallery': 'Gallery',
+                    'footer-link-contact': 'Contact',
+                    'footer-social-title': 'Follow Us',
+                    'footer-social-fb': 'Facebook',
+                    'footer-social-ig': 'Instagram',
+                    'footer-social-wa': 'WhatsApp',
+                    'footer-text': '© 2026 PNR Organic Vermi Compost. All rights reserved.' 
+                }, 
+                ta: { 
+                    'nav-home': 'முகப்பு', 
+                    'nav-about': 'எங்களை பற்றி', 
+                    'nav-products': 'எங்கள் தயாரிப்புகள்', 
+                    'nav-testimonials': 'வாடிக்கையாளர் கருத்துகள்', 
+                    'nav-contact': 'தொடர்பு', 
+                    'toggle-lang': 'English',
+                    'hero-kicker': 'இயற்கை • நச்சில்லாது • நிலத்தை முன்னிட்டு', 
+                    'hero-h1': 'PNR இயற்கை மண்புழு உரம்', 
+                    'hero-p': 'வளமான, உயிருள்ள நிலத்திற்காக எங்கள் உயர்தர வெர்மி காம்போஸ்ட் மற்றும் பஞ்சகவ்யா தயாரிப்புகள் – விவசாயத்திலும், வீட்டுத் தோட்டங்களிலும் பயன்படுத்த ஏற்றது.', 
+                    'hero-btn-primary': 'தயாரிப்புகளை பார்க்க', 
+                    'hero-btn-secondary': 'எங்கள் குழுவை தொடர்பு கொள்ள', 
+                    'hero-stat1-strong': '100% இயற்கை', 
+                    'hero-stat1-text': 'சோதனை செய்யப்பட்ட வெர்மி காம்போஸ்ட் மற்றும் பஞ்சகவ்யா தயாரிப்புகள்.', 
+                    'hero-stat2-strong': 'நில மையப்படுத்திய அணுகுமுறை', 
+                    'hero-stat2-text': 'நில அமைப்பு, உயிரி செயல்பாடு மற்றும் நீண்டநாள் வளத்தைக் கட்டியமைக்க வடிவமைக்கப்பட்டது.', 
+                    'about-h2': 'PNR இயற்கை மண்புழு உரம் பற்றி', 
+                    'about-p': 'PNR இயற்கை மண்புழு உரத்தில், வலிமையான, உயிருடன் இருக்கும் நிலத்தை உருவாக்குவதில் மட்டுமே நாம் கவனம் செலுத்துகிறோம். தேர்ந்தெடுக்கப்பட்ட மூலப்பொருட்கள் மற்றும் ஆரோக்கியமான பூச்சிக்குழுக்களுடன் எங்கள் வெர்மி காம்போஸ்ட் தயாரிக்கப்படுகிறது. இது வேர்களின் வளர்ச்சியை அதிகரித்து, விளைச்சலை உயர்த்தி, நிலத்தின் நீண்டநாள் வளத்தை பாதுகாக்க உதவுகிறது. சிறிய வீட்டு தோட்டங்களிலிருந்து பெரிய நிலங்கள்வரை, இரசாயனப் பொருட்களை குறைத்து, இயற்கை மற்றும் நிலைத்திருக்கும் விவசாயத்துக்கு மாற்ற உதவுகிறோம்.', 
+                    'products-h2': 'எங்கள் தயாரிப்புகள்', 
+                    'products-intro': 'நில வளம், பயிர் வலிமை, இயற்கை வீட்டு பழக்கவழக்கங்கள் மற்றும் சுத்தமான சூழலை உருவாக்க வடிவமைக்கப்பட்ட தொழில்முறை இயற்கை தயாரிப்புகள்.', 
+                    'veg-h3': 'ப்ரீமியம் வெர்மி காம்போஸ்ட்', 
+                    'veg-back-p': 'தேர்ந்தெடுக்கப்பட்ட இயற்கை மூலப்பொருட்கள் மற்றும் ஆரோக்கியமான பூச்சிகளைப் பயன்படுத்தி தயாரிக்கப்படும் இந்த ப்ரீமியம் வெர்மி காம்போஸ்ட், சமநிலை சத்துகள், நுண்ணுயிர் வளம் மற்றும் நில அமைப்பை மேம்படுத்துகிறது.', 
+                    'veg-benefit1': 'நர்சரி ட்ரே மற்றும் படுக்கைகளில் எளிதாகப் பயன்படுத்த ஒரே மாதிரியான தரம்.',
+                    'veg-benefit2': 'வேர்களின் வலிமையான வளர்ச்சிக்கும் தொடக்க வளர்ச்சி உற்சாகத்திற்கும் உதவும்.',
+                    'veg-benefit3': 'நர்சரிகள் மற்றும் காய்கறி பயிரிடுவோருக்கு பரிந்துரைக்கப்படுகிறது.',
+                    'bulk-h3': 'விவசாயிகளுக்கான மொத்த வெர்மி காம்போஸ்ட்',
+                    'bulk-back-p': 'வயல் பயிர்கள், தோட்டங்கள் மற்றும் இயற்கை பண்ணைகளுக்கான முழுமையாக முதிர்ந்த வெர்மி காம்போஸ்ட் மொத்த வழங்கல்.',
+                    'bulk-benefit1': 'டன் அளவில் போட்டித்திறன் மிக்க விவசாயி விலையில் கிடைக்கும்.',
+                    'bulk-benefit2': 'மண் பயன்பாடு, furrow பயன்பாடு மற்றும் basal dressing க்கு ஏற்றது.',
+                    'bulk-benefit3': 'பண்ணை வரை லாஜிஸ்டிக்ஸ் ஆதரவு (இடத்தைப் பொறுத்தது).',
+                    'garden-h3': 'வீட்டு செடிகளுக்கான கார்டன் பேக்',
+                    'garden-back-p': 'குடுவைகள், பிளான்டர்கள் மற்றும் சமையலறை தோட்டங்களுக்கு ஏற்ற வெர்மி காம்போஸ்ட் பேக்குகள்.',
+                    'garden-benefit1': 'மலர் செடிகள், உள்ளரங்க பச்சை செடிகள் மற்றும் காய்கறிகளுக்கு ஏற்றது.',
+                    'garden-benefit2': 'குறைந்த மணம்; அடுக்குமாடி வீடுகளில் சேமிக்க எளிது.',
+                    'garden-benefit3': 'இயற்கை தோட்டப் பணியை தொடங்குபவர்களுக்கு சிறந்த தொடக்கப் பேக்.',
+                    'pglamp-h3': 'பஞ்சகவ்யா மாட்டுச்சாண விளக்கு',
+                    'pglamp-back-p': 'பஞ்சகவ்யா அடிப்படையிலான மாட்டுச்சாண விளக்கு—இரசாயனமில்லா வாழ்வுக்கு ஏற்றது; தினசரி பூஜை, விழாக்கள் மற்றும் வீட்டில் அமைதியான புனித சூழலுக்கு ஏற்றது.',
+                    'pglamp-benefit1': 'இயற்கை மாட்டுச்சாணம் மற்றும் பாரம்பரிய கலவைகளால் தயாரிக்கப்பட்டது; செயற்கை மெழுகு அல்லது பாரஃபின் இல்லை.',
+                    'pglamp-benefit2': 'வழிகாட்டுதல்படி பயன்படுத்தும்போது சுத்தமான எரிப்பு; உள்ளரங்கு பூஜை மற்றும் சிறிய மண்டபங்களுக்கு ஏற்றது.',
+                    'pglamp-benefit3': 'எங்கள் இயற்கை சம்பிராணியுடன் இணைந்து முழுமையான பூஜைத் தொகுப்பாக பயன்படுத்தலாம்.',
+                    'sambrani-h3': 'இயற்கை சம்பிராணி',
+                    'sambrani-back-p': 'எங்கள் இயற்கை சம்பிராணி தேர்ந்தெடுக்கப்பட்ட இயற்கை மூலப்பொருட்களால் தயாரிக்கப்பட்டது—பூஜை, தியானம் மற்றும் வீட்டு இடங்களை புத்துணர்வு செய்ய ஏற்ற வெப்பமான, நிலையான மணம்.',
+                    'sambrani-benefit1': 'செயற்கை நறுமணங்கள் மற்றும் இரசாயன மண மிகைப்பான்கள் இல்லை.',
+                    'sambrani-benefit2': 'வீடுகள், கடைகள் மற்றும் நல்வாழ்வு மூலைகளுக்கு ஏற்ற பாரம்பரிய மணம்.',
+                    'sambrani-benefit3': 'பஞ்சகவ்யா விளக்குகள் மற்றும் இயற்கை விரட்டிகளுடன் முழு இயற்கை வீட்டு வழக்கத்திற்கு ஏற்றது.',
+                    'mosquito-h3': 'இரசாயனமில்லா இயற்கை கொசு விரட்டி',
+                    'mosquito-back-p': 'DEET அல்லது செயற்கை பைரெத்ராய்டுகள் இல்லாமல் தயாரிக்கப்பட்ட இயற்கை கொசு விரட்டி—நம்பகமான இயற்கை செயலிகளைக் கொண்டு திறந்த வெளியில் இருக்கும்போது கொசுக்களை விலக்க உதவுகிறது.',
+                    'mosquito-benefit1': 'இரசாயனமில்லா பூச்சி பராமரிப்பை விரும்பும் வீடுகளுக்கு வடிவமைக்கப்பட்டது.',
+                    'mosquito-benefit2': 'லேபிள் படி பயன்படுத்தும்போது மாடி, முற்றங்கள் மற்றும் பண்ணைத் தங்கல்களுக்கு ஏற்ற ஆதரவு.',
+                    'mosquito-benefit3': 'வயலுக்கு அப்பாலும் PNR இன் இயற்கை மையப்பார்வையுடன் ஒத்துப்போகிறது.',
+                    'benefits-h2': 'முக்கிய நன்மைகள்',
+                    'benefits-intro': 'PNR இயற்கை மண்புழு உரத்தின் ஒவ்வொரு தொகுதியும் பருவம் தோறும் விளைச்சலை தரக்கூடிய உயிருள்ள வளமான மண்ணை உருவாக்க வடிவமைக்கப்பட்டுள்ளது.',
+                    'benefit1-title': '100% இயற்கை',
+                    'benefit1-text': 'முழுவதும் இயற்கை மூலப்பொருட்கள் மற்றும் மண்புழுக்களால் தயாரிக்கப்படுகிறது; இரசாயனச் சேர்வுகள் இல்லை.',
+                    'benefit2-title': 'மண் வளத்தை அதிகரிக்கும்',
+                    'benefit2-text': 'மண் அமைப்பு, ஈரப்பதம் தாங்கும் திறன் மற்றும் நுண்ணுயிர் செயற்பாட்டை மேம்படுத்துகிறது.',
+                    'benefit3-title': 'தாவர வளர்ச்சியை உயர்த்தும்',
+                    'benefit3-text': 'வேர்வளம், மலர்ச்சி மற்றும் விளைச்சலை பல்வேறு பயிர்களில் மேம்படுத்த உதவுகிறது.',
+                    'benefit4-title': 'சூழலுக்கு உகந்தது & இரசாயனமில்லாது',
+                    'benefit4-text': 'உயிரியல் கழிவுகளை மதிப்புள்ள காம்போஸ்டாக மாற்றி கழிவைக் குறைத்து மண் ஆரோக்கியத்தை பாதுகாக்கிறது.',
+                    'why-h2': 'ஏன் PNR இயற்கை மண்புழு உரம்?',
+                    'why-intro': 'பாரம்பரிய காம்போஸ்டிங் அறிவையும் தரத் தணிக்கையையும் இணைத்து ஒவ்வொரு பயிரிடுபவருக்கும் நிலையான முடிவுகளை வழங்குகிறோம்.',
+                    'why1-title': 'உயர் சத்துச் சமநிலை',
+                    'why1-text': 'மைக்ரோ மற்றும் மேக்ரோ சத்துக்கள், நுண்ணுயிர் வளம் ஆகியவற்றின் நல்ல சமநிலை.',
+                    'why2-title': 'விவசாயிகள் நம்பிக்கை',
+                    'why2-text': 'நிலையான தரம் மற்றும் வெளிப்படையான செயல்முறைக்காக விவசாயிகள், நர்சரிகள், வீட்டு தோட்டக்காரர்கள் நம்புகின்றனர்.',
+                    'why3-title': 'தரச் சோதனை செய்யப்பட்ட தயாரிப்பு',
+                    'why3-text': 'முதிர்ச்சி, நிலைத்தன்மை மற்றும் பாதுகாப்பை உறுதிப்படுத்த ஒழுங்கையான தரச் சோதனைகள்.',
+                    'why4-title': 'வேகமான நம்பகமான டெலிவரி',
+                    'why4-text': 'உங்கள் பருவத் திட்டத்திற்கு நேரத்தில் கிடைக்க ஒழுங்கான அனுப்பும் மற்றும் லாஜிஸ்டிக்ஸ் ஆதரவு.',
+                    'test-h2': 'எங்களை பற்றி வாடிக்கையாளர்கள் கூறுவது', 
+                    'test-intro': 'PNR இயற்கை மண்புழு உரத்தின் தரத்தில் விவசாயிகள் மற்றும் தோட்டக்காரர்கள் நம்பிக்கையுடன் உள்ளனர்.', 
+                    'test1-p': '“நான் பயன்படுத்திய சிறந்த வெர்மி காம்போஸ்ட் இது தான். எனது செடிகள் மிகவும் ஆரோக்கியமாக வளர்கின்றன.”', 
+                    'test1-strong': '-', 
+                    'test2-p': '"கார்டன் பேக் பயன்படுத்த எளிது; என் மாடித் தோட்டம் வருடம் முழுவதும் ஆரோக்கியமாகவும் பசுமையாகவும் உள்ளது."',
+                    'test2-strong': '- பிரியா, வீட்டு தோட்டக்காரர், கோயம்புத்தூர்',
+                    'test3-p': '"நம்பகமான தரமும் நேர்த்தியான டெலிவரியும் காரணமாக PNR எங்கள் நர்சரியின் நீண்டகால கூட்டாளியாக உள்ளது."',
+                    'test3-strong': '- செந்தில், நர்சரி உரிமையாளர், சேலம்',
+                    'gallery-h2': 'புகைப்படத் தொகுப்பு',
+                    'gallery-intro': 'எங்கள் காம்போஸ்ட் தயாரிப்பு செயல்முறை, வயல்கள் மற்றும் PNR காம்போஸ்ட் மூலம் வளர்ந்த தாவரங்களின் சில காட்சிகள்.',
+                    'contact-h2': 'எங்களை தொடர்பு கொள்ள', 
+                    'contact-p': 'விலை விவரம், மொத்த ஆர்டர் அல்லது உங்களுக்கு பொருத்தமான தயாரிப்புகள் குறித்து தெரிந்து கொள்ள விரும்புகிறீர்களா? சில விவரங்களை பகிருங்கள், எங்கள் குழு விரைவில் தொடர்பு கொள்கிறது.', 
+                    'contact-details-h3': 'PNR இயற்கை மண்புழு உரத்தை தொடர்பு கொள்ள',
+                    'contact-phone-label': 'தொலைபேசி:',
+                    'contact-phone-value': '90422 12077 / 91501 76679',
+                    'contact-email-label': 'மின்னஞ்சல்:',
+                    'contact-email-value': 'contact@pnr.org.in',
+                    'contact-address-label': 'முகவரி:',
+                    'contact-address-value': 'PNR இயற்கை மண்புழு உரம், தமிழ்நாடு, இந்தியா',
+                    'contact-note': 'உங்கள் பயிர் வகை அல்லது தோட்ட அளவை பகிர்ந்தால், சரியான தயாரிப்பு மற்றும் பயன்பாட்டு அளவை பரிந்துரைக்க எங்களுக்கு உதவும்.',
+                    'contact-name': 'உங்கள் பெயர்', 
+                    'contact-phone-placeholder': 'உங்கள் தொலைபேசி எண்',
+                    'contact-message': 'உங்கள் செய்தி', 
+                    'contact-btn': 'செய்தி அனுப்பு', 
+                    'chat-toggle': 'PNR உதவியாளர் உடன் பேசுங்கள்', 
+                    'chat-title': 'PNR உதவியாளர்', 
+                    'chat-subtitle': 'PNR வெர்மி காம்போஸ்ட் தொடர்பான AI உதவி', 
+                    'chat-greeting': 'வணக்கம், நான் PNR உதவியாளர். எங்கள் வெர்மி காம்போஸ்ட், பஞ்சகவ்யா மாட்டுச்சாண விளக்கு, இயற்கை சம்பிராணி, இரசாயனமில்லா இயற்கை கொசு விரட்டி அல்லது மொத்த ஆர்டர் குறித்து எதையும் கேளுங்கள்; வாடிக்கையாளர்களுக்கான ஆலோசகர் போல தெளிவான வழிகாட்டுதல் தருவேன்.', 
+                    'chat-placeholder': 'உங்கள் கேள்வியை இங்கே தட்டச்சு செய்யுங்கள்…', 
+                    'chat-send': 'அனுப்பு', 
+                    'footer-about-title': 'PNR இயற்கை மண்புழு உரம்',
+                    'footer-about-text': 'விவசாய நிலங்கள் மற்றும் வீட்டு தோட்டங்களுக்கு உயிருள்ள வளமான மண்ணை உருவாக்கும் உயர்தர இயற்கை மண்புழு உரம் மற்றும் தொடர்புடைய தயாரிப்புகள்.',
+                    'footer-links-title': 'விரைவு இணைப்புகள்',
+                    'footer-link-home': 'முகப்பு',
+                    'footer-link-about': 'எங்களை பற்றி',
+                    'footer-link-products': 'தயாரிப்புகள்',
+                    'footer-link-benefits': 'நன்மைகள்',
+                    'footer-link-whyus': 'ஏன் எங்களை தேர்வு செய்ய வேண்டும்',
+                    'footer-link-gallery': 'புகைப்படங்கள்',
+                    'footer-link-contact': 'தொடர்பு',
+                    'footer-social-title': 'எங்களை பின்தொடருங்கள்',
+                    'footer-social-fb': 'பேஸ்புக்',
+                    'footer-social-ig': 'இன்ஸ்டாகிராம்',
+                    'footer-social-wa': 'வாட்ஸ் ஆப்',
+                    'footer-text': '© 2026 PNR இயற்கை மண்புழு உரம். அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.' 
+                } 
+            }; 
+ 
+            let currentLang = 'en'; 
+ 
+            function applyTranslations(lang) { 
+                const dict = translations[lang]; 
+                if (!dict) return; 
+                const elements = document.querySelectorAll('[data-key]'); 
+                elements.forEach(el => { 
+                    const key = el.getAttribute('data-key'); 
+                    const value = dict[key]; 
+                    if (!value) return; 
+                    const tag = el.tagName.toLowerCase(); 
+                    if (tag === 'input' || tag === 'textarea') { 
+                        el.placeholder = value; 
+                    } else { 
+                        el.textContent = value; 
+                    } 
+                }); 
+            } 
+ 
+            if (langToggle) { 
+                const htmlEl = document.documentElement; 
+                let isTamil = false; 
+ 
+                // initial state 
+                applyTranslations('en'); 
+                langToggle.textContent = 'தமிழ்'; 
+                htmlEl.setAttribute('lang', 'en'); 
+ 
+                langToggle.addEventListener('click', function () { 
+                    isTamil = !isTamil; 
+                    currentLang = isTamil ? 'ta' : 'en'; 
+                    document.body.classList.toggle('lang-ta', isTamil); 
+                    htmlEl.setAttribute('lang', currentLang === 'ta' ? 'ta' : 'en'); 
+                    langToggle.textContent = isTamil ? 'English' : 'தமிழ்'; 
+                    applyTranslations(currentLang); 
+                }); 
+            } 
+
+            const animatedSections = document.querySelectorAll('.about, .products, .testimonials'); 
+            const observer = new IntersectionObserver((entries) => { 
+                entries.forEach(entry => { 
+                    if (entry.isIntersecting) { 
+                        entry.target.classList.add('animate'); 
+                        observer.unobserve(entry.target); 
+                    } 
+                }); 
+            }, { 
+                threshold: 0.2 
+            }); 
+ 
+            animatedSections.forEach(section => observer.observe(section)); 
+
+            const contactForm = document.getElementById('contact-form');
+            const contactFormStatus = document.getElementById('contact-form-status');
+            const CONTACT_EMAIL = 'revathisparkle@gmail.com';
+
+            const contactFormMessages = {
+                en: {
+                    sending: 'Sending…',
+                    success: 'Thank you! Your message has been sent to contact@pnr.org.in. We will get back to you soon.',
+                    error: 'Sorry, something went wrong. Please try again or email us directly at contact@pnr.org.in.'
+                },
+                ta: {
+                    sending: 'அனுப்புகிறது…',
+                    success: 'நன்றி! உங்கள் செய்தி contact@pnr.org.in க்கு அனுப்பப்பட்டது. விரைவில் தொடர்பு கொள்வோம்.',
+                    error: 'மன்னிக்கவும், செய்தி அனுப்ப முடியவில்லை. மீண்டும் முயற்சிக்கவும் அல்லது contact@pnr.org.in க்கு நேரடியாக மின்னஞ்சல் அனுப்பவும்.'
+                }
+            };
+
+            function showContactFormStatus(type, messageKey) {
+                if (!contactFormStatus) return;
+                const messages = contactFormMessages[currentLang] || contactFormMessages.en;
+                contactFormStatus.hidden = false;
+                contactFormStatus.textContent = messages[messageKey];
+                contactFormStatus.className = 'contact-form-status ' + type;
+            }
+
+            if (contactForm) {
+                contactForm.addEventListener('submit', async function (event) {
+                    event.preventDefault();
+
+                    const formData = new FormData(contactForm);
+                    const name = String(formData.get('name') || '').trim();
+                    const phone = String(formData.get('phone') || '').trim();
+                    const message = String(formData.get('message') || '').trim();
+
+                    if (!name || !phone || !message) return;
+
+                    const submitBtn = contactForm.querySelector('button[type="submit"]');
+                    const messages = contactFormMessages[currentLang] || contactFormMessages.en;
+                    const defaultBtnText = translations[currentLang]?.['contact-btn'] || 'Send Message';
+
+                    if (submitBtn) {
+                        submitBtn.disabled = true;
+                        submitBtn.textContent = messages.sending;
+                    }
+
+                    try {
+                        const response = await fetch('https://formsubmit.co/ajax/' + CONTACT_EMAIL, {
+                            method: 'POST',
+                            headers: {
+                                'Content-Type': 'application/json',
+                                'Accept': 'application/json'
+                            },
+                            body: JSON.stringify({
+                                name: name,
+                                phone: phone,
+                                message: message,
+                                _subject: 'New contact message - PNR Website',
+                                _captcha: 'false'
+                            })
+                        });
+
+                        if (response.ok) {
+                            showContactFormStatus('success', 'success');
+                            contactForm.reset();
+                        } else {
+                            showContactFormStatus('error', 'error');
+                        }
+                    } catch (error) {
+                        showContactFormStatus('error', 'error');
+                    } finally {
+                        if (submitBtn) {
+                            submitBtn.disabled = false;
+                            submitBtn.textContent = defaultBtnText;
+                        }
+                    }
+                });
+            }
+
+            // Chatbot behaviour 
+            const chatbotToggle = document.getElementById('chatbot-toggle'); 
+            const chatbotWindow = document.getElementById('chatbot-window'); 
+            const chatbotClose = document.getElementById('chatbot-close'); 
+            const chatbotForm = document.getElementById('chatbot-form'); 
+            const chatbotInput = document.getElementById('chatbot-input'); 
+            const chatbotMessages = document.getElementById('chatbot-messages'); 
+ 
+            const openChat = () => { 
+                if (!chatbotWindow || !chatbotToggle) return; 
+                chatbotWindow.classList.add('open'); 
+                chatbotToggle.classList.add('hidden'); 
+                setTimeout(() => chatbotInput && chatbotInput.focus(), 100); 
+            }; 
+ 
+            const closeChat = () => { 
+                if (!chatbotWindow || !chatbotToggle) return; 
+                chatbotWindow.classList.remove('open'); 
+                chatbotToggle.classList.remove('hidden'); 
+            }; 
+ 
+            if (chatbotToggle) { 
+                chatbotToggle.addEventListener('click', openChat); 
+            } 
+ 
+            if (chatbotClose) { 
+                chatbotClose.addEventListener('click', closeChat); 
+            } 
+ 
+            function appendMessage(text, sender, isTyping = false) { 
+                if (!chatbotMessages) return; 
+                const bubble = document.createElement('div'); 
+                bubble.className = 'chatbot-message ' + (sender === 'user' ? 'user' : 'bot'); 
+                if (isTyping) { 
+                    bubble.dataset.typing = 'true'; 
+                    bubble.textContent = text; 
+                } else { 
+                    bubble.textContent = text; 
+                } 
+                chatbotMessages.appendChild(bubble); 
+                chatbotMessages.scrollTop = chatbotMessages.scrollHeight; 
+                return bubble; 
+            } 
+ 
+            function getBotReply(message) { 
+                const m = message.toLowerCase(); 
+                const isTamil = currentLang === 'ta' || /[\u0B80-\u0BFF]/.test(message); 
+ 
+                // Greetings / small talk 
+                if (m.includes('hi') || m.includes('hello') || m.includes('vanakkam') || m.includes('வணக்கம்')) { 
+                    if (isTamil) { 
+                        return 'வணக்கம்! PNR இயற்கை மண்புழு உரம் குறித்து உங்களுக்கு என்ன உதவி தேவை? (உதாரணம்: விலை, பயன்படுத்தும் அளவு, மொத்த ஆர்டர் முதலியவை)'; 
+                    } 
+                    return 'Hello! How can I help you with PNR Organic Vermi Compost today? (For example: price, application rate, bulk orders, product suggestions)'; 
+                } 
+ 
+                // Thanks 
+                if (m.includes('thank') || m.includes('thanks') || m.includes('nandri') || m.includes('நன்றி')) { 
+                    if (isTamil) { 
+                        return 'நன்றி! மேலும் ஏதேனும் கேள்வி இருந்தால் எப்போது வேண்டுமானாலும் கேளுங்கள்.'; 
+                    } 
+                    return 'You’re welcome! If you have any other questions, feel free to ask.'; 
+                } 
+ 
+                // Pricing / quotation 
+                if (m.includes('price') || m.includes('cost') || m.includes('rate') || m.includes('quotation') || m.includes('quote') || m.includes('விலை')) { 
+                    if (isTamil) { 
+                        return 'எங்கள் விலை தயாரிப்பு வகை (வெர்மி காம்போஸ்ட், கார்டன் பேக், பஞ்சகவ்யா விளக்கு, இயற்கை சம்பிராணி, கொசு விரட்டி), அளவு மற்றும் உங்கள் இடத்தைப் பொறுத்து மாறும்.\n\n1) எந்த தயாரிப்பு வேண்டும்?\n2) எவ்வளவு (kg / ton / pack)?\n3) உங்கள் நகரம் / பின்கோடு என்ன?\n\nஇந்த விவரங்களை பகிர்ந்தால், உங்களுக்கு பொருத்தமான தெளிவான கொட்டேஷன் எங்கள் குழு அனுப்பும்.'; 
+                    } 
+                    return 'Our pricing depends on:\n\n1) Product type (bulk vermi compost, nursery grade, garden packs, Panchagavya cow dung lamps, organic sambrani, chemical-free mosquito repellent)\n2) Quantity (kg / tons / number of packs / units)\n3) Your city / pin code\n\nShare these three details and we’ll prepare a clear quotation with delivery options for you.'; 
+                } 
+ 
+                // Bulk / dealer / wholesale 
+                if (m.includes('bulk') || m.includes('wholesale') || m.includes('dealer') || m.includes('distributor') || m.includes('agency') || m.includes('மொத்த')) { 
+                    if (isTamil) { 
+                        return 'ஆம், விவசாயப் பண்ணைகள், நர்சரிகள் மற்றும் டீலர்களுக்கான மொத்த மற்றும் வணிக ஒப்பந்தங்களை PNR ஆதரிக்கிறது.\n\nதயவுசெய்து பகிருங்கள்:\n• உங்கள் நிறுவனம் / பண்ணை பெயர்\n• மாதத்திற்கு தேவையான சுமார் அளவு (டன் அல்லது கிலோ)\n• உங்கள் மாவட்டம் / நகரம்\n\nஇந்த தகவல்களை கொண்டு எங்கள் விற்பனை குழு உங்களிடம் நேரடியாக தொடர்பு கொண்டு வணிக விலை மற்றும் டெலிவரி திட்டத்தை பகிரும்.'; 
+                    } 
+                    return 'Yes, we support bulk and dealer orders for farms, nurseries, and resellers.\n\nPlease share:\n• Your farm / business name\n• Approximate monthly volume (in tons or kg)\n• Your district / city\n\nOur sales team will get in touch with commercial pricing and delivery schedules tailored for you.'; 
+                } 
+ 
+                // Application & dosage 
+                if (m.includes('how to use') || m.includes('application') || m.includes('dosage') || m.includes('apply') || m.includes('எப்படி') || m.includes('அளவு')) { 
+                    if (isTamil) { 
+                        return 'பொதுவான வழிகாட்டல் (வெர்மி காம்போஸ்ட் பயன்பாடு):\n\n• வீட்டு தோட்டம் / குடுவை:\n  – 8–10 அங்குல குடுவைக்கு 2–3 கைப்பிடி (சுமார் 150–200 கிராம்)\n  – 30–45 நாட்களுக்கு ஒருமுறை மண்ணில் கலக்கவும்.\n\n• வயல்வெளி பயிர்கள்:\n  – ஏக்கருக்கு 1–2 டன், அடிப்படை உரமாக பயிரிடும் முன் அல்லது நெல்/காய்கறி நடவு நேரத்தில் மண்ணில் கலக்கவும்.\n\nஉங்கள் பயிர் பெயர் மற்றும் நில அளவை எழுதினால், மேலும் துல்லியமான பரிந்துரையை தர முடியும்.'; 
+                    } 
+                    return 'General vermi compost application guidelines:\n\n• Home garden / pots:\n  – For a 8–10 inch pot: 2–3 handfuls (around 150–200 g)\n  – Mix into the top soil every 30–45 days.\n\n• Field crops:\n  – 1–2 tons per acre as a basal dose, mixed into soil before sowing or transplanting.\n\nTell me your crop and approximate area, and I can recommend a more precise application rate.'; 
+                } 
+ 
+                // Product information 
+                if (m.includes('product') || m.includes('which compost') || m.includes('what should i buy') || m.includes('suggest') || m.includes('recommend')) { 
+                    if (isTamil) { 
+                        return 'உங்களுக்கு சரியான தயாரிப்பு உங்கள் பயன்பாட்டைப் பொறுத்தது:\n\n• வீட்டுத் தோட்டம் / குடுவை:\n  – “Garden Pack for Home Plants” – வீட்டு செடிகள், பால்கனி, டெரஸ் தோட்டங்களுக்கு.\n\n• நர்சரிகள் / அதிக மதிப்புள்ள பயிர்கள்:\n  – “Premium Vermi Compost” – நர்சரி ட்ரே, வெஜிடபிள் & மலர்கள்.\n\n• வயல்வெளி / பண்ணைகள்:\n  – “Bulk Vermi Compost for Farmers” – ஏக்கர் அளவிலான பயிர்களுக்கு டன் அளவில்.\n\n• பூஜை / வீட்டு சூழல்:\n  – “Panchagavya Cow Dung Lamp” மற்றும் “Organic Sambrani” – இயற்கை விளக்கு மற்றும் மணம்.\n\n• கொசுக்கள் இல்லா மாடி / தோட்டம்:\n  – “Chemical-Free Organic Mosquito Repellent”.\n\nஉங்கள் பயிர் அல்லது தேவை (எ.கா. மிளகாய், பூஜை, மாடி) மற்றும் பரப்பளவு கூறினால், இதில் எது உங்களுக்கு சரியானது என்பதைச் சொல்கிறேன்.'; 
+                    } 
+                    return 'The right product depends on how you plan to use it:\n\n• Home / terrace garden:\n  – “Garden Pack for Home Plants” – for pots, balcony and terrace setups.\n\n• Nurseries / high value crops:\n  – “Premium Vermi Compost” – fine, screened, ideal for nursery trays and vegetable beds.\n\n• Field crops / plantations:\n  – “Bulk Vermi Compost for Farmers” – supplied in tons for acre‑scale use.\n\n• Prayer / home ambience:\n  – “Panchagavya Cow Dung Lamp” and “Organic Sambrani” – natural lamp and fragrance.\n\n• Mosquito-prone terrace or garden:\n  – “Chemical-Free Organic Mosquito Repellent”.\n\nTell me your crop or need (e.g. chilli, flowers, pooja, terrace) and area, and I’ll point you to the best option.'; 
+                } 
+ 
+                // Delivery / logistics 
+                if (m.includes('delivery') || m.includes('shipping') || m.includes('transport') || m.includes('courier') || m.includes('டெலிவரி') || m.includes('விநியோகம்')) { 
+                    if (isTamil) { 
+                        return 'பொதுவாக 24–48 மணி நேரங்களுக்குள் ஆர்டர்களை அனுப்ப முயற்சி செய்கிறோம். டெலிவரி நேரம் உங்கள் பின்கோடு மற்றும் அளவைப் பொறுத்து மாறும்.\n\nஉங்கள்:\n• பின்கோடு / நகரம்\n• தேவையான தயாரிப்பு மற்றும் அளவு\nஇதனை எழுதுங்கள்; கிடைக்கும் டெலிவரி சேவைகள் மற்றும் சுமார் நேரத்தைச் சொல்லலாம்.'; 
+                    } 
+                    return 'We usually dispatch orders within 24–48 hours. Exact delivery time depends on your pin code and order size.\n\nPlease share:\n• Your city or pin code\n• Product and quantity you need\n\nThen I can tell you the likely delivery options and timelines.'; 
+                } 
+ 
+                // Contact / call back 
+                if (m.includes('contact') || m.includes('phone') || m.includes('call') || m.includes('whatsapp') || m.includes('number') || m.includes('அழைப்பு') || m.includes('எண்')) { 
+                    if (isTamil) { 
+                        return 'எங்கள் குழு நேரடியாக பேசித் தெளிவாக விளக்க உதவும்.\n\nதயவுசெய்து பகிருங்கள்:\n• உங்கள் பெயர்\n• கைபேசி எண் / வாட்ஸ் ஆப் எண்\n• பேசுவதற்கு உங்களுக்கு வசதியான நேரம்\n\nஇந்த விவரங்கள் அடிப்படையில், விலை & தொழில்நுட்ப விளக்கத்துடன் PNR குழு உங்களை தொடர்பு கொள்கிறது.'; 
+                    } 
+                    return 'Our team can call or WhatsApp you with detailed guidance.\n\nPlease share:\n• Your name\n• Phone / WhatsApp number\n• A convenient time to talk\n\nBased on this, the PNR team will reach out with pricing and technical recommendations.'; 
+                } 
+ 
+                // Fallback 
+                if (isTamil) { 
+                    return 'உங்கள் கேள்விக்கு நன்றி. சற்று விரிவாக எழுதுங்கள்:\n• உங்கள் பயிர் / தோட்டம் வகை\n• நிலம் அல்லது குடுவை அளவு\n• உங்கள் நகரம் / மாவட்டம்\n\nஇந்த விவரங்கள் கிடைத்தவுடன், உங்களுக்கு பொருத்தமான PNR தயாரிப்புகள், பயன்படுத்தும் அளவு மற்றும் அடுத்த படிகளை நான் சுருக்கமாக பரிந்துரைக்கிறேன்.'; 
+                } 
+ 
+                return 'Thanks for your question. Please tell me:\n• What you are growing (crops / home garden)\n• Approximate area or number of pots\n• Your city / district\n\nWith this, I can recommend the best PNR products, application rate, and next steps. Our team can then follow up with an exact quotation if you’d like.'; 
+            } 
+ 
+            if (chatbotForm && chatbotInput) { 
+                chatbotForm.addEventListener('submit', function (event) { 
+                    event.preventDefault(); 
+                    const value = chatbotInput.value.trim(); 
+                    if (!value) return; 
+                    appendMessage(value, 'user'); 
+                    chatbotInput.value = ''; 
+ 
+                    const typingBubble = appendMessage(currentLang === 'ta' ? 'தயவு செய்து காத்திருக்கவும்…' : 'Typing…', 'bot', true); 
+ 
+                    setTimeout(() => { 
+                        if (typingBubble && typingBubble.parentNode) { 
+                            typingBubble.parentNode.removeChild(typingBubble); 
+                        } 
+                        const reply = getBotReply(value); 
+                        appendMessage(reply, 'bot'); 
+                    }, 550); 
+                }); 
+            } 
+        }); 
+
+    </script> 
+
+</body> 
+</html> 
